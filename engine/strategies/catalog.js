@@ -1,0 +1,68 @@
+const STRATEGY_CATALOG = [
+  {
+    id: 'whale-copy',
+    name: 'Whale Copy',
+    category: 'execution',
+    riskLevel: 'medium',
+    automation: 'live',
+    description: 'Takip edilen cüzdanlarin on-chain hareketlerinden copy-trade sinyali üretir.',
+  },
+  {
+    id: 'high-probability',
+    name: 'High Probability',
+    category: 'scanner',
+    riskLevel: 'medium',
+    automation: 'live',
+    description: 'Yüksek olasilikli aktif marketleri tarar ve minimum stake ile işlem dener.',
+  },
+  {
+    id: 'arbitrage',
+    name: 'Arbitrage',
+    category: 'pricing',
+    riskLevel: 'high',
+    automation: 'planned',
+    description: 'Bağlantili marketler arasindaki imkansiz fiyatlama farklarini tarar.',
+  },
+  {
+    id: 'calibration',
+    name: 'Calibration',
+    category: 'model',
+    riskLevel: 'medium',
+    automation: 'planned',
+    description: 'Tarihsel veri ve vade davranisi ile fiyatlari yeniden puanlar.',
+  },
+  {
+    id: 'news-analyst',
+    name: 'News Analyst',
+    category: 'llm',
+    riskLevel: 'high',
+    automation: 'planned',
+    description: 'Haber akişini okuyup market etkisini skorlayacak hizli LLM ajanidir.',
+  },
+  {
+    id: 'dead-markets',
+    name: 'Dead Markets',
+    category: 'resolution',
+    riskLevel: 'low',
+    automation: 'live',
+    description: 'Sonucu fiilen belli olan ama hâlâ sapmali fiyatta duran marketleri bulur.',
+  },
+  {
+    id: 'orderflow',
+    name: 'Orderflow',
+    category: 'microstructure',
+    riskLevel: 'high',
+    automation: 'planned',
+    description: 'Canli order book ve akişta yeni oyuncu/desen kirilimini izler.',
+  },
+  {
+    id: 'high-odds-catch',
+    name: 'High Odds Catch',
+    category: 'volatility',
+    riskLevel: 'very-high',
+    automation: 'planned',
+    description: 'Kisa süreli yüksek volatilite firsatlarini minimum boyutla kovalar.',
+  },
+];
+
+module.exports = { STRATEGY_CATALOG };

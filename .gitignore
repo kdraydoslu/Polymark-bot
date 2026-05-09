@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.json
+!package.json
+!package-lock.json
+*.log
+.DS_Store
+çalıştırmak için terminale.txt
